@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="arya-logov1.png" alt="Art3m1s icon" width="168">
+  <img src="assets/branding/arya-logov1.png" alt="Art3m1s icon" width="168">
 </p>
 
 # Art3m1s / Arya
